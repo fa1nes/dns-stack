@@ -1,5 +1,5 @@
 # schema: cdn-direct/1
-# generated-at: 1795872988
+# generated-at: 1795960006
 # providers: 20
 # domains: 78
 # prefixes: 10113
@@ -2730,7 +2730,6 @@ N	amazon	off	79.75.0.0/16
 N	amazon	off	79.125.0.0/17
 N	amazon	off	79.143.156.0/24
 N	amazon	off	79.182.9.0/24
-N	amazon	off	79.182.18.0/24
 N	amazon	off	79.182.45.0/24
 N	amazon	off	79.182.69.0/24
 N	amazon	off	79.182.133.0/24
@@ -9670,6 +9669,7 @@ N	microsoft	off	198.91.39.0/24
 N	microsoft	off	198.99.146.0/24
 N	microsoft	off	198.99.155.0/24
 N	microsoft	off	198.167.255.0/24
+N	microsoft	off	198.169.230.0/24
 N	microsoft	off	198.181.201.0/24
 N	microsoft	off	198.185.5.0/24
 N	microsoft	off	198.186.138.0/24
