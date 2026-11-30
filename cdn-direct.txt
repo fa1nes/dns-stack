@@ -1,8 +1,8 @@
 # schema: cdn-direct/1
-# generated-at: 1795960006
+# generated-at: 1796055112
 # providers: 20
 # domains: 78
-# prefixes: 10113
+# prefixes: 10122
 P	akamai	Akamai
 P	alibaba	阿里云
 P	amazon	AWS
@@ -3024,6 +3024,7 @@ N	amazon	off	103.73.186.0/23
 N	amazon	off	103.78.50.0/24
 N	amazon	off	103.78.120.0/22
 N	amazon	off	103.80.6.0/24
+N	amazon	off	103.80.106.0/24
 N	amazon	off	103.85.213.0/24
 N	amazon	off	103.94.140.0/24
 N	amazon	off	103.94.240.0/22
@@ -5935,7 +5936,8 @@ N	amazon	off	209.142.78.0/23
 N	amazon	off	209.142.112.0/24
 N	amazon	off	209.152.192.0/19
 N	amazon	off	209.159.32.0/19
-N	amazon	off	209.160.100.0/22
+N	amazon	off	209.160.100.0/23
+N	amazon	off	209.160.103.0/24
 N	amazon	off	209.162.176.0/20
 N	amazon	off	209.163.0.0/18
 N	amazon	off	209.163.96.0/24
@@ -7885,6 +7887,7 @@ N	cloudflare	off	185.176.159.0/24
 N	cloudflare	off	185.178.196.0/22
 N	cloudflare	off	185.189.26.0/24
 N	cloudflare	off	185.198.24.0/23
+N	cloudflare	off	185.208.158.0/24
 N	cloudflare	off	185.218.87.0/24
 N	cloudflare	off	185.220.20.0/24
 N	cloudflare	off	185.229.206.0/24
@@ -8179,6 +8182,8 @@ N	huawei	cn	49.4.112.0/21
 N	huawei	cn	49.4.120.0/22
 N	huawei	cn	49.4.124.0/23
 N	huawei	cn	49.4.126.0/24
+N	huawei	cn	60.201.0.0/16
+N	huawei	cn	60.202.0.0/16
 N	huawei	cn	60.204.0.0/16
 N	huawei	cn	101.245.0.0/17
 N	huawei	cn	101.245.128.0/19
@@ -8248,6 +8253,7 @@ N	huawei	cn	117.78.0.0/18
 N	huawei	cn	119.3.0.0/16
 N	huawei	cn	120.46.0.0/16
 N	huawei	cn	121.36.0.0/15
+N	huawei	cn	121.71.0.0/16
 N	huawei	cn	122.9.0.0/19
 N	huawei	cn	122.9.32.0/20
 N	huawei	cn	122.9.224.0/19
@@ -8701,7 +8707,8 @@ N	imperva	off	198.143.39.0/24
 N	imperva	off	198.143.41.0/24
 N	imperva	off	198.143.45.0/24
 N	imperva	off	198.143.46.0/23
-N	imperva	off	198.143.48.0/22
+N	imperva	off	198.143.48.0/24
+N	imperva	off	198.143.50.0/23
 N	imperva	off	198.143.52.0/24
 N	imperva	off	198.143.54.0/23
 N	imperva	off	198.143.56.0/24
@@ -8868,7 +8875,8 @@ N	imperva	off	2a02:e982:13::/48
 N	imperva	off	2a02:e982:14::/48
 N	imperva	off	2a02:e982:1b::/48
 N	imperva	off	2a02:e982:1c::/47
-N	imperva	off	2a02:e982:20::/46
+N	imperva	off	2a02:e982:20::/47
+N	imperva	off	2a02:e982:22::/48
 N	imperva	off	2a02:e982:25::/48
 N	imperva	off	2a02:e982:27::/48
 N	imperva	off	2a02:e982:29::/48
@@ -9761,6 +9769,7 @@ N	microsoft	off	205.135.212.0/23
 N	microsoft	off	205.143.44.0/23
 N	microsoft	off	205.210.7.0/24
 N	microsoft	off	206.63.200.0/22
+N	microsoft	off	206.63.232.0/22
 N	microsoft	off	206.109.76.0/24
 N	microsoft	off	206.130.81.0/24
 N	microsoft	off	206.138.168.0/21
