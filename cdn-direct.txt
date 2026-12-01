@@ -1,8 +1,8 @@
 # schema: cdn-direct/1
-# generated-at: 1796055112
+# generated-at: 1796166603
 # providers: 20
 # domains: 78
-# prefixes: 10122
+# prefixes: 10133
 P	akamai	Akamai
 P	alibaba	阿里云
 P	amazon	AWS
@@ -947,6 +947,7 @@ N	alibaba	off	155.102.220.0/23
 N	alibaba	off	155.102.223.0/24
 N	alibaba	off	155.102.224.0/19
 N	alibaba	off	156.59.108.0/24
+N	alibaba	off	156.227.20.0/24
 N	alibaba	off	156.236.17.0/24
 N	alibaba	off	161.117.0.0/16
 N	alibaba	off	163.5.166.0/24
@@ -2805,6 +2806,7 @@ N	amazon	off	87.81.32.0/19
 N	amazon	off	87.84.233.0/24
 N	amazon	off	87.85.64.0/24
 N	amazon	off	87.86.212.0/23
+N	amazon	off	87.192.202.0/23
 N	amazon	off	87.229.36.0/24
 N	amazon	off	87.229.110.0/24
 N	amazon	off	87.236.67.0/24
@@ -3084,7 +3086,6 @@ N	amazon	off	103.229.233.0/24
 N	amazon	off	103.235.88.0/24
 N	amazon	off	103.237.104.0/23
 N	amazon	off	103.238.120.0/24
-N	amazon	off	103.238.128.0/24
 N	amazon	off	103.241.87.0/24
 N	amazon	off	103.246.148.0/22
 N	amazon	off	103.246.251.0/24
@@ -3621,6 +3622,7 @@ N	amazon	off	140.167.0.0/16
 N	amazon	off	140.200.0.0/16
 N	amazon	off	140.228.26.0/24
 N	amazon	off	140.232.76.0/23
+N	amazon	off	140.232.157.0/24
 N	amazon	off	140.233.128.0/20
 N	amazon	off	140.233.148.0/22
 N	amazon	off	140.233.152.0/21
@@ -3758,8 +3760,11 @@ N	amazon	off	146.116.248.0/24
 N	amazon	off	146.130.0.0/16
 N	amazon	off	146.133.124.0/24
 N	amazon	off	146.133.127.0/24
+N	amazon	off	146.162.1.0/24
 N	amazon	off	146.162.2.0/23
-N	amazon	off	146.162.6.0/23
+N	amazon	off	146.162.4.0/22
+N	amazon	off	146.162.8.0/22
+N	amazon	off	146.162.12.0/24
 N	amazon	off	146.162.30.0/23
 N	amazon	off	146.167.0.0/16
 N	amazon	off	146.184.92.0/22
@@ -3813,6 +3818,7 @@ N	amazon	off	148.162.0.0/16
 N	amazon	off	148.163.131.0/24
 N	amazon	off	149.7.12.0/23
 N	amazon	off	149.7.15.0/24
+N	amazon	off	149.18.69.0/24
 N	amazon	off	149.19.6.0/23
 N	amazon	off	149.20.11.0/24
 N	amazon	off	149.23.105.0/24
@@ -4248,7 +4254,6 @@ N	amazon	off	162.61.0.0/16
 N	amazon	off	162.73.0.0/16
 N	amazon	off	162.85.0.0/16
 N	amazon	off	162.87.0.0/16
-N	amazon	off	162.117.20.0/24
 N	amazon	off	162.120.24.0/21
 N	amazon	off	162.120.32.0/21
 N	amazon	off	162.120.52.0/22
@@ -4309,6 +4314,7 @@ N	amazon	off	163.76.160.0/24
 N	amazon	off	163.76.176.0/23
 N	amazon	off	163.76.192.0/24
 N	amazon	off	163.114.248.0/22
+N	amazon	off	163.114.252.0/23
 N	amazon	off	163.119.128.0/17
 N	amazon	off	163.123.172.0/22
 N	amazon	off	163.128.87.0/24
@@ -4885,7 +4891,7 @@ N	amazon	off	185.172.155.0/24
 N	amazon	off	185.175.91.0/24
 N	amazon	off	185.177.26.0/24
 N	amazon	off	185.179.176.0/24
-N	amazon	off	185.181.26.0/24
+N	amazon	off	185.181.26.0/23
 N	amazon	off	185.185.77.0/24
 N	amazon	off	185.185.78.0/24
 N	amazon	off	185.186.111.0/24
@@ -4908,12 +4914,14 @@ N	amazon	off	185.214.82.0/23
 N	amazon	off	185.215.115.0/24
 N	amazon	off	185.216.70.0/24
 N	amazon	off	185.217.192.0/23
+N	amazon	off	185.218.24.0/24
 N	amazon	off	185.219.146.0/23
 N	amazon	off	185.221.84.0/24
 N	amazon	off	185.222.248.0/22
 N	amazon	off	185.224.66.0/23
 N	amazon	off	185.225.252.0/22
 N	amazon	off	185.226.166.0/24
+N	amazon	off	185.227.126.0/23
 N	amazon	off	185.229.146.0/23
 N	amazon	off	185.230.65.0/24
 N	amazon	off	185.230.66.0/24
@@ -5937,7 +5945,6 @@ N	amazon	off	209.142.112.0/24
 N	amazon	off	209.152.192.0/19
 N	amazon	off	209.159.32.0/19
 N	amazon	off	209.160.100.0/23
-N	amazon	off	209.160.103.0/24
 N	amazon	off	209.162.176.0/20
 N	amazon	off	209.163.0.0/18
 N	amazon	off	209.163.96.0/24
@@ -7223,6 +7230,7 @@ N	amazon	off	2a05:dfc3:f740::/44
 N	amazon	off	2a06:1180:36af::/48
 N	amazon	off	2a06:56c1:1000::/48
 N	amazon	off	2a06:5901:8000::/38
+N	amazon	off	2a06:7ac0:f02::/47
 N	amazon	off	2a06:9801:2b0::/48
 N	amazon	off	2a06:9801:ffb::/48
 N	amazon	off	2a06:e881:9600::/48
@@ -7304,11 +7312,13 @@ N	amazon	off	2a10:ba00:2::/47
 N	amazon	off	2a10:ba00:4::/46
 N	amazon	off	2a10:ba00:8::/47
 N	amazon	off	2a10:ba00:10::/47
+N	amazon	off	2a10:ba00:12::/48
 N	amazon	off	2a10:ba00:bee5::/48
 N	amazon	off	2a10:fa80:3::/48
 N	amazon	off	2a10:fa80:f::/48
 N	amazon	off	2a10:fa80:17::/48
 N	amazon	off	2a10:fa80:19::/48
+N	amazon	off	2a10:fa80:1e::/48
 N	amazon	off	2a11:5ec0::/48
 N	amazon	off	2a11:9c80::/29
 N	amazon	off	2a11:bd80::/32
@@ -10052,6 +10062,7 @@ N	tencent	cn	149.41.128.0/18
 N	tencent	cn	149.41.192.0/20
 N	tencent	cn	149.41.224.0/19
 N	tencent	cn	150.158.0.0/16
+N	tencent	cn	150.248.0.0/18
 N	tencent	cn	150.248.128.0/19
 N	tencent	cn	150.248.160.0/20
 N	tencent	cn	152.136.0.0/16
