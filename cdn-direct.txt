@@ -1,8 +1,8 @@
 # schema: cdn-direct/1
-# generated-at: 1796166603
+# generated-at: 1796271553
 # providers: 20
 # domains: 78
-# prefixes: 10133
+# prefixes: 10120
 P	akamai	Akamai
 P	alibaba	阿里云
 P	amazon	AWS
@@ -963,7 +963,6 @@ N	alibaba	off	163.181.42.0/23
 N	alibaba	off	163.181.44.0/22
 N	alibaba	off	163.181.48.0/21
 N	alibaba	off	163.181.56.0/24
-N	alibaba	off	163.181.58.0/24
 N	alibaba	off	163.181.60.0/23
 N	alibaba	off	163.181.63.0/24
 N	alibaba	off	163.181.66.0/23
@@ -1095,11 +1094,12 @@ N	alibaba	off	2404:2280:196::/48
 N	alibaba	off	2404:2280:198::/46
 N	alibaba	off	2404:2280:19c::/47
 N	alibaba	off	2404:2280:19e::/48
-N	alibaba	off	2404:2280:1a4::/46
+N	alibaba	off	2404:2280:1a4::/47
+N	alibaba	off	2404:2280:1a7::/48
 N	alibaba	off	2404:2280:1a8::/47
 N	alibaba	off	2404:2280:1b2::/48
 N	alibaba	off	2404:2280:1b4::/46
-N	alibaba	off	2404:2280:1b8::/47
+N	alibaba	off	2404:2280:1b9::/48
 N	alibaba	off	2404:2280:1ba::/48
 N	alibaba	off	2404:2280:1bf::/48
 N	alibaba	off	2404:2280:1c1::/48
@@ -1686,6 +1686,7 @@ N	amazon	off	43.250.192.0/21
 N	amazon	off	43.251.180.0/22
 N	amazon	off	44.192.0.0/10
 N	amazon	off	45.8.84.0/22
+N	amazon	off	45.8.173.0/24
 N	amazon	off	45.9.128.0/22
 N	amazon	off	45.10.57.0/24
 N	amazon	off	45.11.252.0/23
@@ -2538,7 +2539,7 @@ N	amazon	off	69.164.100.0/24
 N	amazon	off	69.169.224.0/20
 N	amazon	off	69.170.187.0/24
 N	amazon	off	69.172.0.0/18
-N	amazon	off	69.173.148.0/24
+N	amazon	off	69.173.148.0/23
 N	amazon	off	69.194.144.0/22
 N	amazon	off	69.196.242.0/24
 N	amazon	off	69.197.0.0/18
@@ -2900,6 +2901,7 @@ N	amazon	off	92.112.74.0/23
 N	amazon	off	92.113.49.0/24
 N	amazon	off	92.113.50.0/23
 N	amazon	off	92.113.52.0/23
+N	amazon	off	92.113.68.0/24
 N	amazon	off	92.113.100.0/24
 N	amazon	off	92.114.32.0/24
 N	amazon	off	92.192.0.0/15
@@ -3038,7 +3040,6 @@ N	amazon	off	103.107.56.0/24
 N	amazon	off	103.109.83.0/24
 N	amazon	off	103.116.4.0/23
 N	amazon	off	103.116.6.0/24
-N	amazon	off	103.119.213.0/24
 N	amazon	off	103.124.134.0/23
 N	amazon	off	103.125.224.0/22
 N	amazon	off	103.136.10.0/24
@@ -3073,6 +3074,7 @@ N	amazon	off	103.195.60.0/22
 N	amazon	off	103.195.128.0/23
 N	amazon	off	103.195.130.0/24
 N	amazon	off	103.196.32.0/24
+N	amazon	off	103.197.19.0/24
 N	amazon	off	103.205.76.0/22
 N	amazon	off	103.207.60.0/23
 N	amazon	off	103.211.172.0/24
@@ -3326,7 +3328,7 @@ N	amazon	off	129.224.224.0/19
 N	amazon	off	129.235.0.0/16
 N	amazon	off	129.239.0.0/16
 N	amazon	off	130.12.86.0/24
-N	amazon	off	130.12.159.0/24
+N	amazon	off	130.12.158.0/23
 N	amazon	off	130.17.72.0/24
 N	amazon	off	130.17.74.0/23
 N	amazon	off	130.17.85.0/24
@@ -3348,8 +3350,6 @@ N	amazon	off	130.137.16.0/24
 N	amazon	off	130.137.26.0/24
 N	amazon	off	130.137.28.0/23
 N	amazon	off	130.137.47.0/24
-N	amazon	off	130.137.63.0/24
-N	amazon	off	130.137.69.0/24
 N	amazon	off	130.137.78.0/23
 N	amazon	off	130.137.80.0/23
 N	amazon	off	130.137.82.0/24
@@ -3737,10 +3737,7 @@ N	amazon	off	145.224.128.0/23
 N	amazon	off	145.224.144.0/24
 N	amazon	off	145.224.160.0/23
 N	amazon	off	145.224.176.0/23
-N	amazon	off	145.224.192.0/20
-N	amazon	off	145.224.208.0/21
-N	amazon	off	145.224.216.0/22
-N	amazon	off	145.224.220.0/23
+N	amazon	off	145.224.192.0/19
 N	amazon	off	145.243.216.0/24
 N	amazon	off	146.0.0.0/23
 N	amazon	off	146.0.2.0/24
@@ -3964,7 +3961,8 @@ N	amazon	off	153.45.117.0/24
 N	amazon	off	153.45.118.0/23
 N	amazon	off	153.45.120.0/24
 N	amazon	off	153.45.122.0/23
-N	amazon	off	153.45.124.0/22
+N	amazon	off	153.45.124.0/23
+N	amazon	off	153.45.126.0/24
 N	amazon	off	153.45.224.0/21
 N	amazon	off	153.45.232.0/23
 N	amazon	off	153.45.234.0/24
@@ -3979,7 +3977,7 @@ N	amazon	off	153.72.74.0/23
 N	amazon	off	153.72.76.0/24
 N	amazon	off	153.72.78.0/23
 N	amazon	off	153.72.80.0/22
-N	amazon	off	153.72.86.0/24
+N	amazon	off	153.72.86.0/23
 N	amazon	off	153.72.88.0/21
 N	amazon	off	153.72.232.0/23
 N	amazon	off	153.79.110.0/23
@@ -4026,8 +4024,9 @@ N	amazon	off	155.197.0.0/16
 N	amazon	off	155.226.0.0/23
 N	amazon	off	155.226.2.0/24
 N	amazon	off	155.226.16.0/23
-N	amazon	off	155.226.32.0/23
-N	amazon	off	155.226.34.0/24
+N	amazon	off	155.226.32.0/22
+N	amazon	off	155.226.36.0/23
+N	amazon	off	155.226.38.0/24
 N	amazon	off	155.226.48.0/24
 N	amazon	off	155.226.64.0/24
 N	amazon	off	155.226.80.0/24
@@ -5471,6 +5470,7 @@ N	amazon	off	202.44.120.0/23
 N	amazon	off	202.44.122.0/24
 N	amazon	off	202.44.127.0/24
 N	amazon	off	202.45.131.0/24
+N	amazon	off	202.46.132.0/23
 N	amazon	off	202.49.204.0/24
 N	amazon	off	202.50.102.0/24
 N	amazon	off	202.50.194.0/24
@@ -5911,6 +5911,7 @@ N	amazon	off	209.92.136.0/24
 N	amazon	off	209.92.138.0/23
 N	amazon	off	209.92.140.0/22
 N	amazon	off	209.92.232.0/21
+N	amazon	off	209.96.4.0/24
 N	amazon	off	209.102.227.0/24
 N	amazon	off	209.107.194.0/24
 N	amazon	off	209.107.197.0/24
@@ -5944,7 +5945,7 @@ N	amazon	off	209.142.78.0/23
 N	amazon	off	209.142.112.0/24
 N	amazon	off	209.152.192.0/19
 N	amazon	off	209.159.32.0/19
-N	amazon	off	209.160.100.0/23
+N	amazon	off	209.160.100.0/24
 N	amazon	off	209.162.176.0/20
 N	amazon	off	209.163.0.0/18
 N	amazon	off	209.163.96.0/24
@@ -6563,12 +6564,8 @@ N	amazon	off	2602:f4a8:904::/48
 N	amazon	off	2602:f4d2:a00::/48
 N	amazon	off	2602:f4d2:a02::/48
 N	amazon	off	2602:f517:a::/48
-N	amazon	off	2602:f628::/45
-N	amazon	off	2602:f628:8::/46
-N	amazon	off	2602:f628:c::/47
-N	amazon	off	2602:f628:80::/45
-N	amazon	off	2602:f628:88::/46
-N	amazon	off	2602:f628:8c::/47
+N	amazon	off	2602:f628::/44
+N	amazon	off	2602:f628:80::/44
 N	amazon	off	2602:f669::/48
 N	amazon	off	2602:f6dc:4::/48
 N	amazon	off	2602:f6eb::/40
@@ -6755,24 +6752,14 @@ N	amazon	off	2605:84c0:2000::/48
 N	amazon	off	2605:9cc0::/46
 N	amazon	off	2605:9cc0:11f::/48
 N	amazon	off	2605:9cc0:378::/48
-N	amazon	off	2605:9cc0:3a7::/48
-N	amazon	off	2605:9cc0:3b4::/48
 N	amazon	off	2605:9cc0:3c2::/48
 N	amazon	off	2605:9cc0:492::/47
 N	amazon	off	2605:9cc0:64d::/48
-N	amazon	off	2605:9cc0:c00::/47
-N	amazon	off	2605:9cc0:c03::/48
-N	amazon	off	2605:9cc0:c05::/48
 N	amazon	off	2605:9cc0:c08::/48
 N	amazon	off	2605:9cc0:c0a::/47
 N	amazon	off	2605:9cc0:c0c::/48
-N	amazon	off	2605:9cc0:c0f::/48
-N	amazon	off	2605:9cc0:c12::/47
-N	amazon	off	2605:9cc0:c15::/48
+N	amazon	off	2605:9cc0:c12::/48
 N	amazon	off	2605:9cc0:c17::/48
-N	amazon	off	2605:9cc0:c1a::/47
-N	amazon	off	2605:9cc0:c1d::/48
-N	amazon	off	2605:9cc0:c1e::/48
 N	amazon	off	2605:9cc0:f03e::/48
 N	amazon	off	2605:a7c0:100::/45
 N	amazon	off	2605:a7c0:108::/46
@@ -7696,7 +7683,6 @@ N	cloudflare	off	90.96.176.0/20
 N	cloudflare	off	91.192.106.0/23
 N	cloudflare	off	91.213.221.0/24
 N	cloudflare	off	91.224.186.0/24
-N	cloudflare	off	92.44.1.0/24
 N	cloudflare	off	93.95.19.0/24
 N	cloudflare	off	93.118.176.0/24
 N	cloudflare	off	93.118.189.0/24
@@ -7829,7 +7815,6 @@ N	cloudflare	off	156.71.149.0/24
 N	cloudflare	off	156.224.73.0/24
 N	cloudflare	off	156.234.250.0/24
 N	cloudflare	off	156.238.181.0/24
-N	cloudflare	off	156.243.83.0/24
 N	cloudflare	off	156.246.69.0/24
 N	cloudflare	off	156.246.70.0/24
 N	cloudflare	off	157.96.22.0/24
@@ -7914,6 +7899,7 @@ N	cloudflare	off	192.71.82.0/24
 N	cloudflare	off	192.86.150.0/24
 N	cloudflare	off	192.103.56.0/24
 N	cloudflare	off	192.120.41.0/24
+N	cloudflare	off	192.190.151.0/24
 N	cloudflare	off	192.250.58.0/23
 N	cloudflare	off	193.8.27.0/24
 N	cloudflare	off	193.8.28.0/24
@@ -8685,7 +8671,7 @@ N	imperva	off	131.125.226.0/24
 N	imperva	off	131.125.228.0/23
 N	imperva	off	131.125.230.0/24
 N	imperva	off	131.125.240.0/21
-N	imperva	off	131.125.248.0/23
+N	imperva	off	131.125.249.0/24
 N	imperva	off	131.125.251.0/24
 N	imperva	off	131.125.252.0/22
 N	imperva	off	149.126.72.0/23
@@ -8712,7 +8698,7 @@ N	imperva	off	192.230.116.0/24
 N	imperva	off	192.230.118.0/23
 N	imperva	off	192.230.120.0/21
 N	imperva	off	198.143.33.0/24
-N	imperva	off	198.143.34.0/23
+N	imperva	off	198.143.34.0/24
 N	imperva	off	198.143.39.0/24
 N	imperva	off	198.143.41.0/24
 N	imperva	off	198.143.45.0/24
@@ -8884,7 +8870,7 @@ N	imperva	off	2a02:e982:e::/48
 N	imperva	off	2a02:e982:13::/48
 N	imperva	off	2a02:e982:14::/48
 N	imperva	off	2a02:e982:1b::/48
-N	imperva	off	2a02:e982:1c::/47
+N	imperva	off	2a02:e982:1c::/48
 N	imperva	off	2a02:e982:20::/47
 N	imperva	off	2a02:e982:22::/48
 N	imperva	off	2a02:e982:25::/48
@@ -9243,7 +9229,7 @@ N	microsoft	off	113.197.64.0/22
 N	microsoft	off	115.42.47.0/24
 N	microsoft	off	117.121.247.0/24
 N	microsoft	off	119.2.57.0/24
-N	microsoft	off	119.15.20.0/24
+N	microsoft	off	119.15.20.0/23
 N	microsoft	off	119.15.23.0/24
 N	microsoft	off	122.149.0.0/16
 N	microsoft	off	124.252.0.0/16
@@ -9784,6 +9770,7 @@ N	microsoft	off	206.109.76.0/24
 N	microsoft	off	206.130.81.0/24
 N	microsoft	off	206.138.168.0/21
 N	microsoft	off	206.187.24.0/21
+N	microsoft	off	206.187.32.0/22
 N	microsoft	off	206.187.48.0/21
 N	microsoft	off	206.187.56.0/22
 N	microsoft	off	206.187.68.0/22
