@@ -1,8 +1,8 @@
 # schema: cdn-direct/1
-# generated-at: 1796362484
+# generated-at: 1796478334
 # providers: 20
 # domains: 78
-# prefixes: 10122
+# prefixes: 10125
 P	akamai	Akamai
 P	alibaba	阿里云
 P	amazon	AWS
@@ -1128,7 +1128,8 @@ N	alibaba	off	2404:2280:20e::/48
 N	alibaba	off	2404:2280:210::/46
 N	alibaba	off	2404:2280:214::/48
 N	alibaba	off	2404:2280:216::/47
-N	alibaba	off	2404:2280:218::/46
+N	alibaba	off	2404:2280:218::/47
+N	alibaba	off	2404:2280:21b::/48
 N	alibaba	off	2404:2280:21d::/48
 N	alibaba	off	2404:2280:21e::/48
 N	alibaba	off	2404:2280:221::/48
@@ -3348,6 +3349,7 @@ N	amazon	off	130.137.16.0/24
 N	amazon	off	130.137.26.0/24
 N	amazon	off	130.137.28.0/23
 N	amazon	off	130.137.47.0/24
+N	amazon	off	130.137.63.0/24
 N	amazon	off	130.137.78.0/23
 N	amazon	off	130.137.80.0/23
 N	amazon	off	130.137.82.0/24
@@ -5273,6 +5275,8 @@ N	amazon	off	198.22.238.0/24
 N	amazon	off	198.29.18.0/23
 N	amazon	off	198.29.24.0/23
 N	amazon	off	198.29.26.0/24
+N	amazon	off	198.36.123.0/24
+N	amazon	off	198.36.127.0/24
 N	amazon	off	198.51.15.0/24
 N	amazon	off	198.51.91.0/24
 N	amazon	off	198.52.96.0/19
@@ -5681,6 +5685,7 @@ N	amazon	off	206.70.0.0/16
 N	amazon	off	206.72.209.0/24
 N	amazon	off	206.108.41.0/24
 N	amazon	off	206.109.79.0/24
+N	amazon	off	206.109.100.0/23
 N	amazon	off	206.124.112.0/24
 N	amazon	off	206.125.40.0/21
 N	amazon	off	206.126.250.0/24
@@ -6715,6 +6720,7 @@ N	amazon	off	2604:26a0:6002::/48
 N	amazon	off	2604:29a0:f000::/44
 N	amazon	off	2604:5c00:12a::/48
 N	amazon	off	2604:7440::/48
+N	amazon	off	2604:a380:100::/46
 N	amazon	off	2604:bc40:6000::/48
 N	amazon	off	2604:d0c0:ae41::/48
 N	amazon	off	2604:d0c0:ae42::/47
@@ -7351,8 +7357,6 @@ N	amazon	off	2a14:e80:108::/48
 N	amazon	off	2a14:e80:10a::/48
 N	amazon	off	2a14:2a00:100::/47
 N	amazon	off	2a14:2a00:102::/48
-N	amazon	off	2a14:2ec0:62b4::/48
-N	amazon	off	2a14:2ec0:854e::/48
 N	amazon	off	2a14:3244:2470::/48
 N	amazon	off	2a14:67c2:510::/48
 N	amazon	off	2a14:67c2:576::/48
@@ -7674,6 +7678,8 @@ N	cloudflare	off	82.153.184.0/24
 N	cloudflare	off	83.245.67.0/24
 N	cloudflare	off	84.232.93.0/24
 N	cloudflare	off	84.236.184.0/24
+N	cloudflare	off	87.83.127.0/24
+N	cloudflare	off	87.83.197.0/24
 N	cloudflare	off	87.84.129.0/24
 N	cloudflare	off	87.85.66.0/24
 N	cloudflare	off	87.85.71.0/24
@@ -7842,9 +7848,7 @@ N	cloudflare	off	164.138.5.0/24
 N	cloudflare	off	165.101.60.0/23
 N	cloudflare	off	166.88.240.0/24
 N	cloudflare	off	167.1.137.0/24
-N	cloudflare	off	167.74.92.0/22
 N	cloudflare	off	167.74.130.0/24
-N	cloudflare	off	167.74.142.0/23
 N	cloudflare	off	167.148.84.0/23
 N	cloudflare	off	167.182.119.0/24
 N	cloudflare	off	168.151.31.0/24
@@ -9163,7 +9167,7 @@ N	microsoft	off	72.152.0.0/14
 N	microsoft	off	74.7.0.0/16
 N	microsoft	off	74.116.254.0/23
 N	microsoft	off	74.117.19.0/24
-N	microsoft	off	74.119.196.0/22
+N	microsoft	off	74.119.199.0/24
 N	microsoft	off	74.144.0.0/12
 N	microsoft	off	74.160.0.0/14
 N	microsoft	off	74.176.0.0/14
@@ -9709,8 +9713,6 @@ N	microsoft	off	199.65.27.0/24
 N	microsoft	off	199.65.29.0/24
 N	microsoft	off	199.65.30.0/23
 N	microsoft	off	199.65.40.0/24
-N	microsoft	off	199.65.243.0/24
-N	microsoft	off	199.65.247.0/24
 N	microsoft	off	199.65.251.0/24
 N	microsoft	off	199.83.78.0/23
 N	microsoft	off	199.88.152.0/24
@@ -9774,6 +9776,7 @@ N	microsoft	off	205.135.211.0/24
 N	microsoft	off	205.135.212.0/23
 N	microsoft	off	205.143.44.0/23
 N	microsoft	off	205.210.7.0/24
+N	microsoft	off	206.41.52.0/24
 N	microsoft	off	206.63.200.0/22
 N	microsoft	off	206.63.232.0/22
 N	microsoft	off	206.109.76.0/24
